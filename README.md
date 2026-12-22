@@ -4,7 +4,7 @@ The hand is a real recording: me signing *asslema*, "hello" in Tunisian Sign Lan
 
 <br>
 
-<a href="https://raed-brini.github.io/ichara/"><img src="assets/ichara.jpg" width="100%" alt="Ichara: a webcam that reads Tunisian Sign Language"></a>
+<a href="https://raed-brini.github.io/ichara/"><img src="assets/ichara.webp" width="100%" alt="Ichara: a webcam that reads Tunisian Sign Language"></a>
 
 ### Ichara · إشارة
 
@@ -17,7 +17,7 @@ I found no public dataset, model or tool for Tunisian Sign Language, so I starte
 
 <br>
 
-<a href="https://wordhone.com"><img src="assets/wordhone.jpg" width="100%" alt="WordHone: SAT vocabulary that comes back until you know it"></a>
+<a href="https://wordhone.com"><img src="assets/wordhone.webp" width="100%" alt="WordHone: SAT vocabulary that comes back until you know it"></a>
 
 ### WordHone
 
@@ -31,10 +31,10 @@ Vocabulary practice for the Digital SAT. Miss a word and it returns at growing i
 ### Websites
 
 <p>
-<a href="https://raed-brini.github.io/mango-website/"><img src="assets/mano.jpg" width="49%" alt="MANŌ: a mango juice that pours as you scroll"></a>
-<a href="https://myriam-zhioua-nutritionniste.com"><img src="assets/myriam.jpg" width="49%" alt="Myriam Zhioua: a nutritionist's practice, online"></a>
-<a href="https://raed-brini.github.io/las_fallas/"><img src="assets/las-fallas.jpg" width="49%" alt="Las Fallas: five nights of fire, explained in Spanish"></a>
-<a href="https://raed-brini.github.io/valencia_cuidad/"><img src="assets/valencia.jpg" width="49%" alt="València: a visual guide to the city, in Spanish"></a>
+<a href="https://raed-brini.github.io/mango-website/"><img src="assets/mano.webp" width="49%" alt="MANŌ: a mango juice that pours as you scroll"></a>
+<a href="https://myriam-zhioua-nutritionniste.com"><img src="assets/myriam.webp" width="49%" alt="Myriam Zhioua: a nutritionist's practice, online"></a>
+<a href="https://raed-brini.github.io/las_fallas/"><img src="assets/las-fallas.webp" width="49%" alt="Las Fallas: five nights of fire, explained in Spanish"></a>
+<a href="https://raed-brini.github.io/valencia_cuidad/"><img src="assets/valencia.webp" width="49%" alt="València: a visual guide to the city, in Spanish"></a>
 </p>
 
 - **[MANŌ](https://raed-brini.github.io/mango-website/)**: a product page where scrolling plays 151 still frames as one film. GSAP, Lenis, canvas.
