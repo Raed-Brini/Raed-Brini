@@ -4,7 +4,7 @@ The hand is a real recording: me signing *asslema*, "hello" in Tunisian Sign Lan
 
 <br>
 
-<a href="https://raed-brini.github.io/ichara/" style="border-radius: 25px;"><img src="assets/ichara.jpg" width="100%" alt="Ichara: a webcam that reads Tunisian Sign Language"></a>
+<a href="https://raed-brini.github.io/ichara/"><img src="assets/ichara.jpg" width="100%" alt="Ichara: a webcam that reads Tunisian Sign Language"></a>
 
 ### Ichara · إشارة
 
