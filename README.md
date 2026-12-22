@@ -1,6 +1,6 @@
-<a href="https://raed-brini.github.io/ichara/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp"><img src="assets/header.webp" width="100%" alt="Raed Brini. Student in Tunis. I teach computers to read hands, and build websites. White studs on a blue wooden wall, as the light goes from noon to night and back."></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp"><img src="assets/header.webp" width="100%" alt="Raed Brini. Student in Tunis. I teach computers to read hands, and build websites. White studs on a blue wooden wall, as the light goes from noon to night and back."></picture>
 
-Every dot in my name is a 3D stud, built and lit in Blender with Python. One loop is one day. The small drawings below are each made of 21 points, the number my software sees in a hand.
+Every dot in my name is a 3D stud, built and lit in Blender with Python. One loop is one day. 
 
 <br>
 
