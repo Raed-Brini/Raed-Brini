@@ -39,4 +39,4 @@ Vocabulary practice for the Digital SAT. Miss a word and it returns at growing i
 
 - **[MANŌ](https://raed-brini.github.io/mango-website/)**: a product page where scrolling plays 151 still frames as one film. GSAP, Lenis, canvas.
 - **[Myriam Zhioua](https://myriam-zhioua-nutritionniste.com)**: the website of a nutritionist in Tunis, in French.
-- **[Las Fallas](https://raed-brini.github.io/las_fallas/)** and **[València](https://raed-brini.github.io/valencia_cuidad/)**: two guides in Spanish, written in plain HTML, CSS and JavaScript.
+- **[Las Fallas](https://raed-brini.github.io/las_fallas/)** (with Youssef Akrimi) and **[València](https://raed-brini.github.io/valencia_cuidad/)** (with Ameur Grolli): two guides in Spanish, written in plain HTML, CSS and JavaScript.
