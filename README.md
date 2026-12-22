@@ -1,16 +1,42 @@
-## Hi there 👋
+<a href="https://raed-brini.github.io/ichara/"><img src="assets/hello.svg" width="100%" alt="Raed Brini. Student in Tunis. I teach computers to read hands, and build websites. A hand made of 21 points signs asslema, hello."></a>
 
-<!--
-**Raed-Brini/Raed-Brini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The hand is a real recording: me signing *asslema*, "hello" in Tunisian Sign Language, reduced to the 21 points my software sees. Every picture below is drawn with 21 points too.
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://raed-brini.github.io/ichara/"><img src="assets/ichara.jpg" width="100%" alt="Ichara: a webcam that reads Tunisian Sign Language"></a>
+
+### Ichara · إشارة
+
+I found no public dataset, model or tool for Tunisian Sign Language, so I started one. An ordinary webcam reads a sign and says it aloud. It knows three signs so far, learned from 119 recordings of one person, and reaches 86.3% balanced accuracy on recording sessions it had never seen. The paper also explains what that number does *not* prove.
+
+**[Sign to it in your browser](https://raed-brini.github.io/ichara/)** · [Read the paper](https://raed-brini.github.io/ichara/Ichara_Research_Paper_Raed_Brini.pdf) · [Code](https://github.com/Raed-Brini/ichara)<br>
+<sub>Python, PyTorch, MediaPipe, Blender, JavaScript</sub>
+
+**Are you a Deaf signer, an interpreter or a teacher in Tunisia?** The rest of this dictionary needs you. [The form is on the website.](https://raed-brini.github.io/ichara/#join)
+
+<br>
+
+<a href="https://wordhone.com"><img src="assets/wordhone.jpg" width="100%" alt="WordHone: SAT vocabulary that comes back until you know it"></a>
+
+### WordHone
+
+Vocabulary practice for the Digital SAT. Miss a word and it returns at growing intervals until you get it right in several contexts. 386 words, no account needed, and your progress syncs if you make one.
+
+**[Practise on wordhone.com](https://wordhone.com)** · [Code](https://github.com/sat-vocab-mastery/satvocabmastery)<br>
+<sub>React, TypeScript, Tailwind CSS, Firebase</sub>
+
+<br>
+
+### Websites
+
+<p>
+<a href="https://raed-brini.github.io/mango-website/"><img src="assets/mano.jpg" width="49%" alt="MANŌ: a mango juice that pours as you scroll"></a>
+<a href="https://myriam-zhioua-nutritionniste.com"><img src="assets/myriam.jpg" width="49%" alt="Myriam Zhioua: a nutritionist's practice, online"></a>
+<a href="https://raed-brini.github.io/las_fallas/"><img src="assets/las-fallas.jpg" width="49%" alt="Las Fallas: five nights of fire, explained in Spanish"></a>
+<a href="https://raed-brini.github.io/valencia_cuidad/"><img src="assets/valencia.jpg" width="49%" alt="València: a visual guide to the city, in Spanish"></a>
+</p>
+
+- **[MANŌ](https://raed-brini.github.io/mango-website/)**: a product page where scrolling plays 151 still frames as one film. GSAP, Lenis, canvas.
+- **[Myriam Zhioua](https://myriam-zhioua-nutritionniste.com)**: the website of a nutritionist in Tunis, in French.
+- **[Las Fallas](https://raed-brini.github.io/las_fallas/)** and **[València](https://raed-brini.github.io/valencia_cuidad/)**: two guides in Spanish, written in plain HTML, CSS and JavaScript.
