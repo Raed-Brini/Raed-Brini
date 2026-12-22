@@ -1,6 +1,6 @@
-<a href="https://raed-brini.github.io/ichara/"><img src="assets/hello.svg" width="100%" alt="Raed Brini. Student in Tunis. I teach computers to read hands, and build websites. A hand made of 21 points signs asslema, hello."></a>
+<a href="https://raed-brini.github.io/ichara/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp"><img src="assets/header.webp" width="100%" alt="Raed Brini. Student in Tunis. I teach computers to read hands, and build websites. White studs on a blue wooden wall, as the light goes from noon to night and back."></picture></a>
 
-The hand is a real recording: me signing *asslema*, "hello" in Tunisian Sign Language, reduced to the 21 points my software sees. Every picture below is drawn with 21 points too.
+Every dot in my name is a 3D stud, built and lit in Blender with Python. One loop is one day. The small drawings below are each made of 21 points, the number my software sees in a hand.
 
 <br>
 
