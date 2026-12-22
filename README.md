@@ -17,6 +17,10 @@ I found no public dataset, model or tool for Tunisian Sign Language, so I starte
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" width="100%" alt=""></picture>
+
+<br>
+
 <a href="https://wordhone.com"><img src="assets/wordhone.webp" width="100%" alt="WordHone: SAT vocabulary that comes back until you know it"></a>
 
 ### WordHone
@@ -25,6 +29,10 @@ Vocabulary practice for the Digital SAT. Miss a word and it returns at growing i
 
 **[Practise on wordhone.com](https://wordhone.com)** · [Code](https://github.com/sat-vocab-mastery/satvocabmastery)<br>
 <sub>React, TypeScript, Tailwind CSS, Firebase</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" width="100%" alt=""></picture>
 
 <br>
 
