@@ -25,7 +25,7 @@ Most public data I found for Tunisian Sign Language is still photos, but a sign 
 
 <br>
 
-<a href="https://raed-brini.github.io/infoclub/"><img src="assets/algobob.webp" width="100%" alt="AlgoBob's home page: Bob, a small yellow character, balances on a row of sorted balls under the French title Regarde l'algorithme travailler (watch the algorithm at work)"></a>
+<a href="https://raed-brini.github.io/infoclub/"><img src="assets/algobob.webp" width="100%" alt="AlgoBob's home page: Bob, a small yellow character, balances on a row of sorted balls under the title Watch the algorithm at work"></a>
 
 ### AlgoBob
 
