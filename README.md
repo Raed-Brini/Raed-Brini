@@ -25,6 +25,21 @@ I found no public dataset, model or tool for Tunisian Sign Language, so I starte
 
 <br>
 
+<a href="https://raed-brini.github.io/infoclub/"><img src="assets/algobob.webp" width="100%" alt="AlgoBob: algorithms you can watch at work. Bob, a small yellow character, balances on a row of sorted balls."></a>
+
+### AlgoBob
+
+Free computer science lessons, exercises and corrected exams for high-school students in Tunisia, in French and English. 33 algorithms run step by step inside the lessons: the current line lights up in the pseudocode, and you can type your own values. On the home page, a sort runs live, then Bob drops in to start the next one.
+
+**[Watch an algorithm run](https://raed-brini.github.io/infoclub/#/doc/3si-algo-c3/voir)** · [Open the site](https://raed-brini.github.io/infoclub/) · [Code](https://github.com/Raed-Brini/infoclub)<br>
+<sub>React, TypeScript, Vite, Canvas, Firebase</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" width="100%" alt=""></picture>
+
+<br>
+
 <a href="https://wordhone.com"><img src="assets/wordhone.webp" width="100%" alt="WordHone: SAT vocabulary that comes back until you know it"></a>
 
 ### WordHone
