@@ -12,7 +12,7 @@ Every dot in my name is a 3D stud, built and lit in Blender with Python. One loo
 
 ### Ichara · إشارة
 
-I found no public dataset, model or tool for Tunisian Sign Language, so I started one. An ordinary webcam reads a sign and says it aloud. It knows three signs so far, learned from 119 recordings of one person, and reaches 86.3% balanced accuracy on recording sessions it had never seen. The paper also explains what that number does *not* prove.
+Most public data I found for Tunisian Sign Language is still photos, but a sign is a movement. So I started recording signs in motion. An ordinary webcam reads a sign and says it aloud. It knows three signs so far, learned from 119 recordings of one person, and reaches 86.3% balanced accuracy on recording sessions it had never seen. The paper also explains what that number does *not* prove.
 
 **[Sign to it in your browser](https://raed-brini.github.io/ichara/)** · [Read the paper](https://raed-brini.github.io/ichara/Ichara_Research_Paper_Raed_Brini.pdf) · [Code](https://github.com/Raed-Brini/ichara)<br>
 <sub>Python, PyTorch, MediaPipe, Blender, JavaScript</sub>
