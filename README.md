@@ -25,13 +25,13 @@ Most public data I found for Tunisian Sign Language is still photos, but a sign 
 
 <br>
 
-<a href="https://algobob.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/algobob-still.webp"><img src="assets/algobob.webp" width="100%" alt="AlgoBob's home page, titled Watch the algorithm at work: Bob, a small yellow character, hops along a row of sorted balls, balances on some of them, then kicks the name of the sort to start the next one"></picture></a>
+<a href="https://algobob.com/en/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/algobob-still.webp"><img src="assets/algobob.webp" width="100%" alt="AlgoBob's home page, titled Watch the algorithm at work: Bob, a small yellow character, hops along a row of sorted balls, balances on some of them, then kicks the name of the sort to start the next one"></picture></a>
 
 ### AlgoBob
 
 Free computer science lessons, exercises and corrected exams for high-school students in Tunisia, in French and English. 33 algorithms run step by step inside the lessons: the current line lights up in the pseudocode, and you can type your own values. On the home page, a sort runs live, then Bob drops in to start the next one.
 
-**[Watch an algorithm run](https://algobob.com/#/doc/3si-algo-c3/voir)** · [Open algobob.com](https://algobob.com/) · [Code](https://github.com/Raed-Brini/infoclub)<br>
+**[Watch an algorithm run](https://algobob.com/en/3si/sorting/animations/)** · [Open algobob.com](https://algobob.com/en/) · [Code](https://github.com/Raed-Brini/infoclub)<br>
 <sub>React, TypeScript, Vite, Canvas, Firebase</sub>
 
 <br>
